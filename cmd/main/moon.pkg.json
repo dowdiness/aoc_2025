@@ -1,0 +1,9 @@
+{
+  "is-main": true,
+  "import": [
+    {
+      "path": "dowdiness/aoc_2025",
+      "alias": "lib"
+    }
+  ]
+}
