@@ -1,0 +1,11 @@
+{
+  "import": [
+    {
+      "path": "moonbitlang/x/fs",
+      "alias": "fs"
+    }
+  ],
+  "deps": {
+    "moonbitlang/x/fs": "0.4.10"
+  }
+}
