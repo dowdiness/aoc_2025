@@ -1,0 +1,16 @@
+{
+  "is-main": true,
+  "import": [
+    {
+      "path": "moonbitlang/x/fs",
+      "alias": "fs"
+    },
+    {
+      "path": "dowdiness/aoc_2025/day1",
+      "alias": "lib"
+    }
+  ],
+  "deps": {
+    "moonbitlang/x/fs": "0.4.10"
+  }
+}
